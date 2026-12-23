@@ -1,0 +1,12 @@
+m  edges   labeled sets
+30  45   616
+31  53   27720
+32  58   1564640
+33  62   184800
+34  66   12320
+35  70   352
+36  80   15246
+37  90   277200
+38  100   2793560
+38  101   1386000
+All 22 points checked. Counts and extension bounds agree.
